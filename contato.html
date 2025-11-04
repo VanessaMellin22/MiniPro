@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+    
+    function Form(){
+      var nome = document.getElementById("nome").value;
+      var email = document.getElementById("email").value;
+      var mensagem = document.getElementById("mensagem").value;
+
+      if (nome == "" || email == "" || mensagem == "") {
+        alert("⚠️ Por favor, preencha todos os campos antes de enviar.");
+      } else {
+        alert("✅ Formulário enviado com sucesso!\nObrigada, " + nome + "!\nLogo entraremos em contato pelo e-mail: " + email);
+      }
+    };
+  </script>
+</head>
+<body bgcolor="#f1e4f3">
+
+     <p>
+    <img src="banner2.png" alt="" width="100%">
+  </p>
+  <p align="center">
+    
+     <br>
+    <font color="#f686bd"><b><i>Deseja falar conosco ou solicitar nossos serviços? Preencha com seus dados e envie sua mensagem.</i></b></font>
+   </p> 
+   <hr>
+
+   <br>
+    <form align="center">
+      <p>
+        <label for="nome"><font color="#ff">👤Nome:</font></label>
+        <input type="text" id="nome" name="Nome" required>
+      </p>
+      <p>
+        <label for="email"><font><i>📧E-mail:</font></i></label>
+        <input type="email" id="email" name="Email" required>
+      </p>
+      
+      <p>
+        <label for="mensagem"><i>💬Mensagem / Pedido:</i></label><br>
+        <textarea id="mensagem" name="Mensagem" rows="6" cols="40" required></textarea>
+      </p>
+      <p>
+        <label for="email"><font><i>Primeiro contato conosco?</font></i></label>
+        <input type="checkbox" id="email" name="Email" required>
+      </p>
+      <p>
+        <input type="submit" value="Enviar pedido✅" onclick="Form()">
+        <input type="reset" value="Limpar❌">
+      </p>
+    </form>
+    <br>
+    <hr>
+
+
+    <br><br>
+    
+    
+    <p align="center">
+    <font>Telefone:</font>
+    <font>📞 (11) 9 9999-9999</font><br><br>
+
+    <img src="20181218065336.jpg" alt="localização" width="350" height="180"><br>
+    <font>Endereço:</font>
+    <font><i>
+     📍 Rua das Flores, 123 <br>
+      Centro — Cidade Exemplo, SP
+    </i></font>
+    <br><br>
+    </p>
+  </p>
+ 
+
+  <!-- Rodapé -->
+    <hr>
+  <footer>
+    <p align="center"><font color="#f686bd" size="Times New Roman">© <span id="ano">2025 </span>Floricultura BELA FLOR. Todos os direitos reservados.</font></p>
+  </footer>
+</body>
+</html>
